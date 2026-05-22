@@ -4,7 +4,7 @@
 
 <p><strong>✦ Senior Flutter Developer · Mobile App Architect · Team Lead ✦</strong></p>
 
-<p>🇮🇳 Faridabad, India &nbsp;|&nbsp; 💼 Open to opportunities &nbsp;|&nbsp; ⚡ 3.8+ yrs Flutter</p>
+<p>🇮🇳 Faridabad, India &nbsp;|&nbsp; 💼 Open to opportunities &nbsp;|&nbsp; ⚡ 5+ yrs Flutter</p>
 
 </div>
 
@@ -14,7 +14,7 @@
 
 I'm a **Senior Flutter Developer** who architects production-grade mobile apps for iOS & Android. I've shipped **3+ real-world Flutter apps** — including a B2C customer app and a Kiosk system running at Awfis co-working spaces across India. I mentor teams, obsess over clean code, and believe great architecture is invisible.
 
-| 🏆 3.8+ yrs Flutter | 📈 35% performance improvement | 👩‍💻 100+ led devs & students |
+| 🏆 5+ yrs Flutter | 📈 35% performance improvement | 👩‍💻 100+ led devs & students |
 |---|---|---|
 
 ---
