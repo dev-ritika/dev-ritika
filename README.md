@@ -64,7 +64,7 @@ I'm a **Senior Flutter Developer** who architects production-grade mobile apps f
 ## 📌 What I'm up to
 
 - 🔭 **Now** — Senior Flutter Developer @ elRed.io · Building B2C & Kiosk apps · Mentoring devs · Owning architecture
-- 📚 **Learning** — Native platform channels · Advanced Riverpod · App scaling · Android SDK & iOS SDK integrations
+- 📚 **Learning** — Native platform channels · Advanced Riverpod · App scaling · Android SDK & iOS SDK integrations · Native ML integrations
 - 🤝 **Open to** — Flutter open-source collaboration · Senior / Lead Flutter roles
 
 ---
