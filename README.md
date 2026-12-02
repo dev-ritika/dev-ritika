@@ -16,7 +16,7 @@ I'm a **Senior Flutter Engineer** building production apps for iOS & Android. I 
 
 ```dart
 final ritika = FlutterEngineer(
-  stack:    ['Flutter', 'Dart', 'BLoC/Cubit', 'Clean Architecture'],
+  stack:    ['Flutter', 'Dart', 'Provider/BLoC/Cubit', 'Clean Architecture'],
   obsessedWith: ['60 FPS', 'small app sizes', 'fast cold starts'],
   sideQuest: 'An AI tutor that runs fully offline, on-device 🤖',
 );
