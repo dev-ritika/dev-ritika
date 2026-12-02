@@ -4,7 +4,7 @@
 
 <p><strong>✦ Senior Flutter Engineer · Mobile Performance & Architecture · Team Lead ✦</strong></p>
 
-<p>🇮🇳 Faridabad, India &nbsp;|&nbsp; 💼 Open to remote & relocation &nbsp;|&nbsp; ⚡ 4+ yrs Flutter</p>
+<p>🇮🇳 Faridabad, India &nbsp;|&nbsp; 💼 Open to remote & relocation &nbsp;|&nbsp; ⚡ 4+ yrs Flutter experience</p>
 
 </div>
 
